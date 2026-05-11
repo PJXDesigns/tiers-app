@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Tiers</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e8e8e8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #1e1e1e;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav a {
+      color: #888;
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 24px;
+    }
+    nav a:hover { color: #fff; }
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+      flex: 1;
+    }
+    .label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #555;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .effective {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 48px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin: 40px 0 12px;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.75;
+      color: #aaa;
+      margin-bottom: 16px;
+    }
+    ul {
+      margin: 0 0 16px 20px;
+    }
+    ul li {
+      font-size: 15px;
+      line-height: 1.75;
+      color: #aaa;
+      margin-bottom: 6px;
+    }
+    .divider {
+      border: none;
+      border-top: 1px solid #1e1e1e;
+      margin: 40px 0;
+    }
+    a { color: #4f8ef7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      padding: 24px 40px;
+      border-top: 1px solid #1e1e1e;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #555;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: #555; margin-left: 20px; }
+    footer a:hover { color: #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Tiers</a>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <div class="label">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="effective">Effective Date: May 10, 2026</p>
+
+    <p>
+      This Privacy Policy describes how Tiers ("the App," "we," "us") collects, uses, and protects information when you use the Tiers iOS application. Tiers is a personal athletic training dashboard built for individual use.
+    </p>
+
+    <h2>1. Who We Are</h2>
+    <p>
+      Tiers is a personal-use iOS application developed and operated by an individual developer. The App is not affiliated with any company and is not made available to the general public. It is used solely by the developer for personal athletic training and performance tracking.
+    </p>
+
+    <h2>2. Data We Access</h2>
+    <p>Tiers accesses the following data to power the training dashboard:</p>
+    <ul>
+      <li><strong>Oura Ring Data (via Oura API):</strong> Sleep metrics, heart rate variability (HRV), resting heart rate, respiratory rate, readiness scores, and activity data.</li>
+      <li><strong>Apple HealthKit:</strong> Biometric data synced from Oura Ring to Apple Health, including sleep, HRV, resting heart rate, and respiratory rate.</li>
+      <li><strong>Apple Calendar (EventKit):</strong> Workout events synced from TrainingPeaks via iCal subscription, used to display the training schedule.</li>
+      <li><strong>Nutrition Data:</strong> Manually imported CSV exports from Cronometer containing calorie and macronutrient information.</li>
+      <li><strong>Body Composition Data:</strong> Manually entered InBody scan results (weight, skeletal muscle mass, body fat percentage, and related metrics).</li>
+    </ul>
+
+    <h2>3. How We Use Your Data</h2>
+    <p>All data accessed by Tiers is used exclusively to:</p>
+    <ul>
+      <li>Display a unified daily and weekly training dashboard on the user's device.</li>
+      <li>Track trends in recovery, body composition, and performance over time.</li>
+      <li>Generate personalized coaching insights using the Anthropic API (Claude), where prompts and relevant metrics are sent to Anthropic's API for AI-generated analysis.</li>
+    </ul>
+    <p>Data is never used for advertising, marketing, or any commercial purpose.</p>
+
+    <h2>4. Data Storage &amp; Retention</h2>
+    <p>
+      Tiers does not operate any backend servers or databases. All data is stored locally on the user's device or accessed in real-time via the respective APIs (Oura, HealthKit). No personal data is transmitted to or stored on third-party servers by Tiers, with the exception of queries sent to the Anthropic API for coaching insight generation (see Section 3).
+    </p>
+    <p>
+      API credentials (such as Oura API tokens) are stored securely in the iOS Keychain and are never shared or transmitted outside of authenticated API requests to the respective service providers.
+    </p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>Tiers integrates with the following third-party services, each governed by their own privacy policies:</p>
+    <ul>
+      <li><strong>Oura Health Oy</strong> — <a href="https://ouraring.com/privacy-policy" target="_blank">ouraring.com/privacy-policy</a></li>
+      <li><strong>Apple HealthKit &amp; EventKit</strong> — <a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></li>
+      <li><strong>Anthropic, PBC</strong> — <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></li>
+    </ul>
+    <p>Tiers does not sell, rent, or share your data with any other third parties.</p>
+
+    <h2>6. Data Sharing</h2>
+    <p>
+      We do not share, sell, rent, or disclose any personal or health data to third parties, advertisers, or data brokers. Data shared with Anthropic's API is limited to anonymized training metrics used solely to generate coaching insights and is subject to Anthropic's privacy policy.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Tiers is not directed at children under the age of 13. The App is a personal-use tool and does not knowingly collect data from minors.
+    </p>
+
+    <h2>8. Your Rights</h2>
+    <p>
+      As the sole user of this personal application, you have full control over all data. You may revoke Oura API access, HealthKit permissions, or Calendar access at any time through your device settings or the Oura app. To delete data stored locally by the App, simply delete the App from your device.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      This Privacy Policy may be updated from time to time. Any changes will be reflected on this page with an updated effective date.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      For questions about this Privacy Policy, please contact: <a href="mailto:your@email.com">your@email.com</a>
+    </p>
+  </main>
+
+  <footer>
+    <span>© 2026 Tiers. Personal use only.</span>
+    <div>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+  </footer>
+</body>
+</html>
